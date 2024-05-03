@@ -1,0 +1,1 @@
+CLICK [HERE](https://github.com/Lory9098/loadit/wiki/LoaditAPI) TO SEE THE WIKI
